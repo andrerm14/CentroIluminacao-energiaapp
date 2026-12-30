@@ -1,0 +1,23 @@
+ELETRO-CENTRO — SITE INSTITUCIONAL
+
+Arquivos:
+- index.html: página principal
+- sobre.html: apresentação institucional
+- privacidade.html: política de privacidade (modelo inicial a revisar)
+- termos.html: termos de uso
+- assets/css/style.css: estilos personalizados
+
+Como visualizar:
+1. Extraia o ZIP.
+2. Abra index.html no navegador ou publique todos os arquivos mantendo a estrutura de pastas.
+
+Dependências externas:
+- Bootstrap 5.3.3 e Bootstrap Icons via CDN.
+- Google Fonts.
+- Fotografias remotas do Unsplash (consulte os termos/licença do Unsplash e mantenha os links/atribuições aplicáveis).
+
+Antes de publicar:
+- Confirme se o telefone (61) 2734-4306 e o link wa.me/556127344306 estão corretos e recebem mensagens.
+- Confirme os dados cadastrais e endereço.
+- Revise a Política de Privacidade de acordo com hospedagem, cookies, formulários, Google Ads, Analytics, remarketing e demais ferramentas realmente ativadas.
+- Substitua/adicione as fotos enviadas pelo proprietário.
